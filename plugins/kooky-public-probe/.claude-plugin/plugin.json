@@ -1,7 +1,7 @@
 {
   "name": "kooky-public-probe",
   "displayName": "KOOKY public probe",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Internal test plugin. Reports which version is installed.",
   "author": {
     "name": "KOOKY"
