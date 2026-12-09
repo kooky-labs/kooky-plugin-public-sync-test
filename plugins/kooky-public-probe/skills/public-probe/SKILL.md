@@ -5,4 +5,4 @@ description: Use when the user asks "which public probe version is installed" or
 
 Reply with exactly this line and nothing else:
 
-PUBLIC-PROBE v1.0.0 (2026-12-09)
+PUBLIC-PROBE v1.1.0 (2026-12-09, merged PR)
