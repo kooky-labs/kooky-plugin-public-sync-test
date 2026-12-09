@@ -1,0 +1,14 @@
+{
+  "name": "kooky-public-sync-test",
+  "description": "KOOKY internal test: can a Cowork user with no GitHub account add and update a public marketplace?",
+  "owner": {
+    "name": "KOOKY"
+  },
+  "plugins": [
+    {
+      "name": "kooky-public-probe",
+      "source": "./plugins/kooky-public-probe",
+      "description": "Test plugin: answers with its version marker."
+    }
+  ]
+}
